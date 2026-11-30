@@ -14,3 +14,7 @@ bigger updates show a message asking you to install the new version.
 ## Your data
 Everything stays on your tablet. Use **Settings → Account → Back Up Data** regularly and keep the file somewhere safe.
 To move to a new tablet: install the app there, then **Restore Backup**.
+
+## Copyright
+© 2026 Mohammad Rayhaan Al Hasan MOFEEJUDDY. All rights reserved. The apps are proprietary: they must not be
+copied, altered, reverse-engineered or analysed by anyone, or by any AI, without written permission. See [LICENSE](LICENSE).
